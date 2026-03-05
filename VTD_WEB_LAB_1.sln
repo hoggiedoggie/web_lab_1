@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "VTD_WEB_LAB_1", "VTD_WEB_LAB_1.pyproj", "{BBA6B532-5F47-44EE-BA68-F530EF8D5DED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBA6B532-5F47-44EE-BA68-F530EF8D5DED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBA6B532-5F47-44EE-BA68-F530EF8D5DED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7B59B7C-9872-4F1C-AAA3-88DFFD7CDDC6}
+	EndGlobalSection
+EndGlobal
